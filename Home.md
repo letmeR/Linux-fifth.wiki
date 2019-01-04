@@ -49,7 +49,7 @@ Welcome to the **Linux-fifth** wiki!
 16. 对文件进行”chmod a=rw f1”操作后，文件权限为 666
 ***
 
-17. 可实现将文件f1**归属组**从root修改为fsp的是 chown  :root  f1
+17. 可实现将文件f1**归属组**从root修改为fsp的是 chown  :fsp  f1
 ***
 
 18. 可实现将文件f1**归属用户**从root修改为fsp的是 chown  fsp f1  用户：组
